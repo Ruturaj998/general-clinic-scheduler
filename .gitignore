@@ -1,0 +1,4 @@
+*.sqlite*
+.staff-key
+.env
+dist/
